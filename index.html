@@ -1,26 +1,80 @@
+
 <!doctype html>
 <html lang="it">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Progetti</title>
-    <link rel="stylesheet" href="style.css" />
-  </head>
-  <body>
-    <main class="container">
-      <h1>Sito di YE YUHAO</h1>
-      <p>Qui puoi visualizzare e scaricare i progetti disponibili.</p>
-      <ul id="project-list" class="project-list"></ul>
-      <p id="empty-state" class="muted">Nessun progetto disponibile al momento.</p>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YE YUHAO | Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
 
-      <footer class="footer-actions">
-        <a href="admin.html" class="button secondary">Area amministratore</a>
-        <a href="http://172.20.10.3/crud/create.php" class="button">Sito Dipendenti</a>
-        <a href="http://informaticina.altervista.org/employees/" target="_blank" rel="noopener" class="button">Altervista</a>
-        <a href="https://github.com" target="_blank" rel="noopener" class="button">GitHub</a>
-      </footer>
+<body>
+
+    <header class="navbar">
+        <div class="logo">YE<span>.</span></div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="admin.html">Amministratore</a>
+        </nav>
+    </header>
+
+    <main class="container">
+
+        <section class="hero">
+            <span class="tag">IL MIO SPAZIO DIGITALE</span>
+
+            <h1>Benvenuto nel mio<br>
+                <span>mondo digitale.</span>
+            </h1>
+
+            <p>
+                Sono YE YUHAO. In questo sito puoi trovare
+                i miei progetti, le mie applicazioni e i miei lavori
+                realizzati nel campo dell'informatica.
+            </p>
+
+            <a href="#links" class="button">
+                Scopri i miei progetti →
+            </a>
+        </section>
+
+        <section id="links" class="links-section">
+            <h2>Le mie piattaforme</h2>
+            <p>Accedi rapidamente ai miei siti e strumenti.</p>
+
+            <div class="cards">
+
+                <a href="http://172.20.10.3/crud/create.php" class="card">
+                    <div class="card-icon">👥</div>
+                    <h3>Sito Dipendenti</h3>
+                    <p>Applicazione per la gestione dei dipendenti.</p>
+                    <span>Visita il sito →</span>
+                </a>
+
+                <a href="http://informaticina.altervista.org/employees/"
+                   target="_blank" rel="noopener" class="card">
+                    <div class="card-icon">🌐</div>
+                    <h3>Altervista</h3>
+                    <p>Il mio progetto pubblicato online.</p>
+                    <span>Visita il sito →</span>
+                </a>
+
+                <a href="https://github.com"
+                   target="_blank" rel="noopener" class="card">
+                    <div class="card-icon">💻</div>
+                    <h3>GitHub</h3>
+                    <p>Codice sorgente e progetti informatici.</p>
+                    <span>Visita GitHub →</span>
+                </a>
+
+            </div>
+        </section>
+
     </main>
 
-    <script src="app.js"></script>
-  </body>
+    <footer>
+        <p>© 2026 YE YUHAO | Tutti i diritti riservati.</p>
+    </footer>
+
+</body>
 </html>
